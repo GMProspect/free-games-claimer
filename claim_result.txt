@@ -1,0 +1,46 @@
+﻿=======================================================
+  Epic Games Free Claimer (API + Cookies)
+=======================================================
+
+[Auth] EPIC_BEARER_TOKEN: OK
+[Auth] EPIC_EG1: OK (eg1~eyJraWQiOiJnX19W...)
+[Auth] _epicSID: OK
+
+[1/2] Buscando juegos gratis...
+  Encontrados 2 juegos gratis:
+    -> Return to Ash
+    -> STALCRAFT: X Edici�n Starter
+
+[2/2] Reclamando juegos...
+
+  Intentando reclamar: Return to Ash
+    namespace: 511a5b709ee242fb9603378b071d99d7
+    offer_id:  06cd7ef2079646dcb6c5b04e04e1d676
+  Account ID: da469138...6308
+    Status: 404
+    Respuesta: {
+  "errorCode": "errors.com.epicgames.common.not_found",
+  "errorMessage": "Sorry the resource you were trying to find could not be found",
+  "numericErrorCode": 1004,
+  "originatingService": "com.epicgames.fulfillment.public",
+  "intent": "prod"
+}
+    [!] Alt Error: HTTPSConnectionPool(host='orderprocessor-prod.ol.epicgames.com', port=443): Max retries exceeded with url: /api/v1/orders (Caused by NameResolutionError("HTTPSConnection(host='orderprocessor-prod.ol.epicgames.com', port=443): Failed to resolve 'orderprocessor-prod.ol.epicgames.com' ([Errno 11001] getaddrinfo failed)"))
+
+  Intentando reclamar: STALCRAFT: X Edici�n Starter
+    namespace: 1319020a7c08408489d4dc9c5b1df4c0
+    offer_id:  d6111db209c34b068736ca33411c9209
+  Account ID: da469138...6308
+    Status: 404
+    Respuesta: {
+  "errorCode": "errors.com.epicgames.common.not_found",
+  "errorMessage": "Sorry the resource you were trying to find could not be found",
+  "numericErrorCode": 1004,
+  "originatingService": "com.epicgames.fulfillment.public",
+  "intent": "prod"
+}
+    [!] Alt Error: HTTPSConnectionPool(host='orderprocessor-prod.ol.epicgames.com', port=443): Max retries exceeded with url: /api/v1/orders (Caused by NameResolutionError("HTTPSConnection(host='orderprocessor-prod.ol.epicgames.com', port=443): Failed to resolve 'orderprocessor-prod.ol.epicgames.com' ([Errno 11001] getaddrinfo failed)"))
+
+=======================================================
+  Proceso completado!
+=======================================================
